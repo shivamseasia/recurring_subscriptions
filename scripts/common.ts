@@ -1,7 +1,7 @@
 // common.ts
 import * as anchor from "@coral-xyz/anchor";
 import { PublicKey } from "@solana/web3.js";
-import idl from "../target/idl/recurring_payments.json";
+import idl from "../target/idl/recurring_subscriptions.json";
 import dotenv from "dotenv";
 
 dotenv.config();

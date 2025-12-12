@@ -8,10 +8,10 @@ pub mod state;
 
 use instructions::*;
 
-declare_id!("AhNNtBU4Mo7gpemtCsoUEVdhTS88986V3wcBRdCDSt4C");
+declare_id!("ASEYN6F7wEJDswGZZKxpZRpPVqaPY4DcM6D5rBGbtFx3");
 
 #[program]
-pub mod recurring_payments {
+pub mod recurring_subscriptions {
     use super::*;
 
     /// Initialize program (store global config if needed)
